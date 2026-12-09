@@ -1,0 +1,10 @@
+include:
+  - .within.website
+
+exclude:
+  - assets
+  - CNAME
+  - docker-compose.yml
+  - Dockerfile
+  - README.md
+  - scripts
