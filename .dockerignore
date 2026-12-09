@@ -1,0 +1,9 @@
+.dockerignore
+.git
+.github
+assets
+CNAME
+docker-compose.yml
+Dockerfile
+README.md
+scripts
